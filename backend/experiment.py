@@ -15,6 +15,7 @@ from backend.solver import solve_plan
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 SHIFTS_PATH = DATA_DIR / "experiment_shifts.json"
+DEFAULT_SHIFT_PATH = DATA_DIR / "default_shift.json"
 CSV_PATH = DATA_DIR / "experiment_results.csv"
 JSON_PATH = DATA_DIR / "experiment_results.json"
 MODE_NAMES = ("mode_A", "mode_B", "mode_C")
@@ -144,6 +145,97 @@ def _best_single_truck_subset(
             best_key = key
             best_ids = selected
     return sorted(best_ids)
+
+
+def _single_truck_plan(
+    points: list[dict[str, Any]], max_mass_kg: float, max_time_min: float
+) -> dict[str, Any]:
+    truck = {
+        "id": "T1",
+        "name": "Машина 1",
+        "max_mass_kg": max_mass_kg,
+        "max_time_min": max_time_min,
+        "completed_ids": [],
+    }
+    request = {"points": points, "trucks": [truck]}
+    points_by_id = {point["id"]: point for point in points}
+
+    greedy_ids = []
+    used_mass = 0.0
+    used_time = 0.0
+    for point in sorted(points, key=lambda item: item["id"]):
+        if (
+            used_mass + point["mass_kg"] <= max_mass_kg
+            and used_time + point["time_min"] <= max_time_min
+        ):
+            greedy_ids.append(point["id"])
+            used_mass += point["mass_kg"]
+            used_time += point["time_min"]
+
+    optimal_ids = _best_single_truck_subset(points, truck, points_by_id)
+    baseline = _assemble_plan(request, [greedy_ids])
+    optimal = _assemble_plan(request, [optimal_ids])
+
+    def report(plan: Plan) -> dict[str, Any]:
+        return {
+            "planned_ids": plan["trucks"][0]["planned_ids"],
+            "urgent_count": plan["urgent_count"],
+            "total_mass_kg": plan["total_mass_kg"],
+            "total_time_min": plan["total_time_min"],
+            "deferred_ids": plan["deferred_ids"],
+        }
+
+    return {
+        "limits": {"max_mass_kg": max_mass_kg, "max_time_min": max_time_min},
+        "baseline_id_order": report(baseline),
+        "optimal_subset": report(optimal),
+        "same_plan": (
+            baseline["trucks"][0]["planned_ids"]
+            == optimal["trucks"][0]["planned_ids"]
+        ),
+    }
+
+
+def _single_truck_comparison() -> dict[str, Any]:
+    points = json.loads(DEFAULT_SHIFT_PATH.read_text(encoding="utf-8"))
+    cases = [
+        {
+            "id": "greedy_loses_urgent",
+            "name": "Лимиты 45 кг / 35 мин",
+            **_single_truck_plan(points, 45, 35),
+        },
+        {
+            "id": "same_plan",
+            "name": "Одинаковый результат при лимитах 50 кг / 35 мин",
+            **_single_truck_plan(points, 50, 35),
+        },
+    ]
+    expected = (
+        (["A", "D"], ["B", "C"], 1, 2),
+        (["A", "B"], ["A", "B"], 2, 2),
+    )
+    for case, (baseline_ids, optimal_ids, baseline_urgent, optimal_urgent) in zip(
+        cases, expected
+    ):
+        baseline = case["baseline_id_order"]
+        optimal = case["optimal_subset"]
+        if (
+            baseline["planned_ids"] != baseline_ids
+            or optimal["planned_ids"] != optimal_ids
+            or baseline["urgent_count"] != baseline_urgent
+            or optimal["urgent_count"] != optimal_urgent
+            or (case["id"] == "same_plan") != case["same_plan"]
+        ):
+            raise RuntimeError(
+                f"Контроль однорейсового сравнения не пройден: {case['id']}."
+            )
+    return {
+        "description": (
+            "Базовый алгоритм проходит точки по ID; оптимальный перебирает "
+            "подмножества по срочности, массе, времени и ID."
+        ),
+        "cases": cases,
+    }
 
 
 def _mode_b(request: dict[str, Any]) -> Plan:
@@ -404,7 +496,10 @@ def _run(
     return records
 
 
-def _write_results(records: list[dict[str, Any]]) -> None:
+def _write_results(
+    records: list[dict[str, Any]],
+    single_truck_comparison: dict[str, Any],
+) -> None:
     summary = {
         mode: {
             metric: sum(
@@ -418,7 +513,11 @@ def _write_results(records: list[dict[str, Any]]) -> None:
     }
     JSON_PATH.write_text(
         json.dumps(
-            {"summary": summary, "results": records},
+            {
+                "summary": summary,
+                "results": records,
+                "single_truck_comparison": single_truck_comparison,
+            },
             ensure_ascii=False,
             indent=2,
         )
@@ -443,7 +542,10 @@ def _write_results(records: list[dict[str, Any]]) -> None:
             )
 
 
-def _print_summary(records: list[dict[str, Any]]) -> None:
+def _print_summary(
+    records: list[dict[str, Any]],
+    single_truck_comparison: dict[str, Any],
+) -> None:
     print("Сводка совпадений с эталоном (из 12 сценариев)")
     print(f"{'Режим':<10} {'Срочные точки':>15} {'Масса':>10} {'Время':>10}")
     for mode in MODE_NAMES:
@@ -486,6 +588,21 @@ def _print_summary(records: list[dict[str, Any]]) -> None:
             f"C={mode_c['urgent_count']} ({mode_c['assigned_ids_by_truck']})."
         )
 
+    print("\nСравнение одного рейса (A–D):")
+    for case in single_truck_comparison["cases"]:
+        baseline = case["baseline_id_order"]
+        optimal = case["optimal_subset"]
+        print(
+            f"  {case['name']}: по ID "
+            f"{','.join(baseline['planned_ids'])} "
+            f"({baseline['urgent_count']} ср., {baseline['total_mass_kg']} кг, "
+            f"{baseline['total_time_min']} мин); оптимум "
+            f"{','.join(optimal['planned_ids'])} "
+            f"({optimal['urgent_count']} ср., {optimal['total_mass_kg']} кг, "
+            f"{optimal['total_time_min']} мин); планы "
+            f"{'совпадают' if case['same_plan'] else 'различаются'}."
+        )
+
 
 def main() -> None:
     shifts = json.loads(SHIFTS_PATH.read_text(encoding="utf-8"))
@@ -505,8 +622,9 @@ def main() -> None:
     records = _run(shifts)
     if len(records) != 36:
         raise RuntimeError(f"Ожидалось 36 результатов, получено {len(records)}.")
-    _write_results(records)
-    _print_summary(records)
+    single_truck_comparison = _single_truck_comparison()
+    _write_results(records, single_truck_comparison)
+    _print_summary(records, single_truck_comparison)
     print(f"\nРезультаты записаны в {CSV_PATH} и {JSON_PATH}")
 
 

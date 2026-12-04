@@ -2,11 +2,7 @@
   "use strict";
 
   const API_BASE =
-    window.location.protocol === "http:" &&
-    window.location.hostname === "localhost" &&
-    window.location.port === "8000"
-      ? ""
-      : "http://localhost:8000";
+    window.location.protocol === "file:" ? "http://localhost:8000" : "";
 
   const DEFAULT_POINTS = [
     { id: "A", name: "Корпус 1", material: "Бумага", fill_pct: 90, mass_kg: 30, time_min: 15 },
