@@ -1,0 +1,1627 @@
+[
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0169,
+    "planned_ids": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 18.0,
+    "total_time_min": 60.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.7963,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0852,
+    "planned_ids": {
+      "T1": [
+        "D"
+      ],
+      "T2": [
+        "A",
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "D"
+      ],
+      "T2": [
+        "A",
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 13.0,
+    "total_time_min": 12.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.7963,
+    "matches_reference_urgent": false,
+    "matches_reference_mass": false,
+    "matches_reference_time": false,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 1.0102,
+    "planned_ids": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 18.0,
+    "total_time_min": 60.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.7963,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0129,
+    "planned_ids": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 18.0,
+    "total_time_min": 60.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.7503,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0756,
+    "planned_ids": {
+      "T1": [
+        "D"
+      ],
+      "T2": [
+        "A",
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "D"
+      ],
+      "T2": [
+        "A",
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 13.0,
+    "total_time_min": 12.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.7503,
+    "matches_reference_urgent": false,
+    "matches_reference_mass": false,
+    "matches_reference_time": false,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.7153,
+    "planned_ids": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 18.0,
+    "total_time_min": 60.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.7503,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "A",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0104,
+    "planned_ids": {
+      "T1": [],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 18.0,
+    "total_time_min": 60.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.2504,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "B",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0446,
+    "planned_ids": {
+      "T1": [],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 18.0,
+    "total_time_min": 60.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.2504,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "mass_bound",
+    "shift_name": "mass_bound",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "C",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.2674,
+    "planned_ids": {
+      "T1": [],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 18.0,
+    "total_time_min": 60.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 18.0,
+    "reference_total_time_min": 60.0,
+    "reference_elapsed_ms": 0.2504,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0139,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C",
+        "D"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C",
+        "D"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 14.0,
+    "total_time_min": 26.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 28.0,
+    "reference_elapsed_ms": 2.8773,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": false,
+    "matches_reference_time": false,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.142,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "F"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "F"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 14.0,
+    "total_time_min": 24.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 28.0,
+    "reference_elapsed_ms": 2.8773,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": false,
+    "matches_reference_time": false,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 2.6867,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 20.0,
+    "total_time_min": 28.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 28.0,
+    "reference_elapsed_ms": 2.8773,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0139,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 12.0,
+    "total_time_min": 21.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 21.0,
+    "reference_elapsed_ms": 2.9697,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.1603,
+    "planned_ids": {
+      "T1": [
+        "B",
+        "C"
+      ],
+      "T2": [
+        "A"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "B",
+        "C"
+      ],
+      "T2": [
+        "A"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 12.0,
+    "total_time_min": 21.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 21.0,
+    "reference_elapsed_ms": 2.9697,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 2.2762,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 12.0,
+    "total_time_min": 21.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 21.0,
+    "reference_elapsed_ms": 2.9697,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "A",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0136,
+    "planned_ids": {
+      "T1": [
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 12.0,
+    "total_time_min": 21.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 21.0,
+    "reference_elapsed_ms": 0.8018,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "B",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0838,
+    "planned_ids": {
+      "T1": [
+        "C"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "C"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 12.0,
+    "total_time_min": 21.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 21.0,
+    "reference_elapsed_ms": 0.8018,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "time_bound",
+    "shift_name": "time_bound",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "C",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.7025,
+    "planned_ids": {
+      "T1": [
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 12.0,
+    "total_time_min": 21.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 21.0,
+    "reference_elapsed_ms": 0.8018,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0117,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 15.0,
+    "total_time_min": 15.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 15.0,
+    "reference_total_time_min": 15.0,
+    "reference_elapsed_ms": 0.9975,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0781,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 15.0,
+    "total_time_min": 15.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 15.0,
+    "reference_total_time_min": 15.0,
+    "reference_elapsed_ms": 0.9975,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.8731,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B",
+        "C"
+      ]
+    },
+    "urgent_count": 3,
+    "total_mass_kg": 15.0,
+    "total_time_min": 15.0,
+    "reference_urgent_count": 3,
+    "reference_total_mass_kg": 15.0,
+    "reference_total_time_min": 15.0,
+    "reference_elapsed_ms": 0.9975,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0102,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 12.0,
+    "total_time_min": 10.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 10.0,
+    "reference_elapsed_ms": 0.7755,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0755,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 12.0,
+    "total_time_min": 10.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 10.0,
+    "reference_elapsed_ms": 0.7755,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.7969,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 12.0,
+    "total_time_min": 10.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 10.0,
+    "reference_elapsed_ms": 0.7755,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "A",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0107,
+    "planned_ids": {
+      "T1": [
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 12.0,
+    "total_time_min": 10.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 10.0,
+    "reference_elapsed_ms": 0.2626,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "B",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0472,
+    "planned_ids": {
+      "T1": [
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 12.0,
+    "total_time_min": 10.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 10.0,
+    "reference_elapsed_ms": 0.2626,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "exact_fill",
+    "shift_name": "exact_fill",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "C",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.254,
+    "planned_ids": {
+      "T1": [
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D",
+        "E"
+      ],
+      "T2": [
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 12.0,
+    "total_time_min": 10.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 12.0,
+    "reference_total_time_min": 10.0,
+    "reference_elapsed_ms": 0.2626,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.015,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 2.622,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.1262,
+    "planned_ids": {
+      "T1": [
+        "D",
+        "F"
+      ],
+      "T2": [
+        "A",
+        "B",
+        "E"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "D",
+        "F"
+      ],
+      "T2": [
+        "A",
+        "B",
+        "E"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 2.622,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "baseline",
+    "run_number": 1,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 2.26,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 2.622,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "A",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.0161,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 2.7552,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "B",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 0.1322,
+    "planned_ids": {
+      "T1": [
+        "D",
+        "E",
+        "F"
+      ],
+      "T2": [
+        "A",
+        "B"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "D",
+        "E",
+        "F"
+      ],
+      "T2": [
+        "A",
+        "B"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 2.7552,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "t2_time_minus_5",
+    "run_number": 2,
+    "mode": "C",
+    "completed_state": {
+      "T1": [],
+      "T2": []
+    },
+    "elapsed_ms": 2.1871,
+    "planned_ids": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 2.7552,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "A",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0133,
+    "planned_ids": {
+      "T1": [
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 0.8555,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "B",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.0704,
+    "planned_ids": {
+      "T1": [
+        "D"
+      ],
+      "T2": [
+        "B",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "D"
+      ],
+      "T2": [
+        "B",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 0.8555,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": false,
+    "limits_ok": true,
+    "unique_point_ids": true
+  },
+  {
+    "shift_id": "unreachable_point",
+    "shift_name": "unreachable_point",
+    "scenario_id": "first_c_trip_completed_plus_t2_time_minus_5",
+    "run_number": 3,
+    "mode": "C",
+    "completed_state": {
+      "T1": [
+        "A"
+      ],
+      "T2": []
+    },
+    "elapsed_ms": 0.7288,
+    "planned_ids": {
+      "T1": [
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "assignments": {
+      "T1": [
+        "A",
+        "B"
+      ],
+      "T2": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "urgent_count": 2,
+    "total_mass_kg": 20.0,
+    "total_time_min": 29.0,
+    "reference_urgent_count": 2,
+    "reference_total_mass_kg": 20.0,
+    "reference_total_time_min": 29.0,
+    "reference_elapsed_ms": 0.8555,
+    "matches_reference_urgent": true,
+    "matches_reference_mass": true,
+    "matches_reference_time": true,
+    "matches_reference_plan": true,
+    "limits_ok": true,
+    "unique_point_ids": true
+  }
+]
