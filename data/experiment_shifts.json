@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mass_bound",
+    "name": "Жесткое ограничение по массе",
+    "first_completed_trip_id": "A",
+    "points": [
+      {"id": "A", "name": "Срочная точка A", "material": "Бумага", "fill_pct": 95, "mass_kg": 6, "time_min": 4},
+      {"id": "B", "name": "Срочная точка B", "material": "Пластик", "fill_pct": 90, "mass_kg": 6, "time_min": 6},
+      {"id": "C", "name": "Обычная точка C", "material": "Стекло", "fill_pct": 60, "mass_kg": 6, "time_min": 5},
+      {"id": "D", "name": "Обычная точка D", "material": "Бумага", "fill_pct": 50, "mass_kg": 2, "time_min": 2},
+      {"id": "E", "name": "Обычная точка E", "material": "Металл", "fill_pct": 40, "mass_kg": 2, "time_min": 2}
+    ],
+    "trucks": [
+      {"id": "T1", "name": "Машина 1", "max_mass_kg": 6, "max_time_min": 5, "completed_ids": []},
+      {"id": "T2", "name": "Машина 2", "max_mass_kg": 6, "max_time_min": 6, "completed_ids": []}
+    ]
+  },
+  {
+    "id": "time_bound",
+    "name": "Жесткое ограничение по времени",
+    "first_completed_trip_id": "B",
+    "points": [
+      {"id": "A", "name": "Срочная точка A", "material": "Бумага", "fill_pct": 96, "mass_kg": 5, "time_min": 8},
+      {"id": "B", "name": "Срочная точка B", "material": "Пластик", "fill_pct": 91, "mass_kg": 4, "time_min": 7},
+      {"id": "C", "name": "Срочная точка C", "material": "Стекло", "fill_pct": 87, "mass_kg": 6, "time_min": 9},
+      {"id": "D", "name": "Обычная точка D", "material": "Металл", "fill_pct": 65, "mass_kg": 3, "time_min": 4},
+      {"id": "E", "name": "Обычная точка E", "material": "Бумага", "fill_pct": 55, "mass_kg": 2, "time_min": 3}
+    ],
+    "trucks": [
+      {"id": "T1", "name": "Машина 1", "max_mass_kg": 20, "max_time_min": 10, "completed_ids": []},
+      {"id": "T2", "name": "Машина 2", "max_mass_kg": 20, "max_time_min": 10, "completed_ids": []}
+    ]
+  },
+  {
+    "id": "exact_fill",
+    "name": "Точное заполнение лимитов",
+    "first_completed_trip_id": "A",
+    "points": [
+      {"id": "A", "name": "Срочная точка A", "material": "Бумага", "fill_pct": 98, "mass_kg": 10, "time_min": 10},
+      {"id": "B", "name": "Срочная точка B", "material": "Пластик", "fill_pct": 92, "mass_kg": 10, "time_min": 10},
+      {"id": "C", "name": "Обычная точка C", "material": "Стекло", "fill_pct": 70, "mass_kg": 6, "time_min": 6},
+      {"id": "D", "name": "Обычная точка D", "material": "Металл", "fill_pct": 60, "mass_kg": 4, "time_min": 4},
+      {"id": "E", "name": "Обычная точка E", "material": "Бумага", "fill_pct": 45, "mass_kg": 2, "time_min": 2}
+    ],
+    "trucks": [
+      {"id": "T1", "name": "Машина 1", "max_mass_kg": 10, "max_time_min": 10, "completed_ids": []},
+      {"id": "T2", "name": "Машина 2", "max_mass_kg": 10, "max_time_min": 10, "completed_ids": []}
+    ]
+  },
+  {
+    "id": "unreachable_point",
+    "name": "Недоступная срочная точка",
+    "first_completed_trip_id": "A",
+    "points": [
+      {"id": "A", "name": "Срочная доступная точка A", "material": "Бумага", "fill_pct": 90, "mass_kg": 5, "time_min": 5},
+      {"id": "B", "name": "Срочная недоступная точка B", "material": "Стекло", "fill_pct": 100, "mass_kg": 11, "time_min": 10},
+      {"id": "C", "name": "Срочная доступная точка C", "material": "Пластик", "fill_pct": 88, "mass_kg": 4, "time_min": 4},
+      {"id": "D", "name": "Обычная точка D", "material": "Металл", "fill_pct": 60, "mass_kg": 3, "time_min": 3},
+      {"id": "E", "name": "Обычная точка E", "material": "Бумага", "fill_pct": 55, "mass_kg": 2, "time_min": 2}
+    ],
+    "trucks": [
+      {"id": "T1", "name": "Машина 1", "max_mass_kg": 8, "max_time_min": 8, "completed_ids": []},
+      {"id": "T2", "name": "Машина 2", "max_mass_kg": 10, "max_time_min": 9, "completed_ids": []}
+    ]
+  }
+]

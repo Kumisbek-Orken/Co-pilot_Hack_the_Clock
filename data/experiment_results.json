@@ -1,0 +1,2187 @@
+{
+  "summary": {
+    "mode_A": {
+      "urgent": 12,
+      "mass": 10,
+      "time": 10
+    },
+    "mode_B": {
+      "urgent": 11,
+      "mass": 12,
+      "time": 11
+    },
+    "mode_C": {
+      "urgent": 12,
+      "mass": 12,
+      "time": 12
+    }
+  },
+  "results": [
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_A",
+      "elapsed_ms": 0.018791,
+      "urgent_count": 2,
+      "total_mass_kg": 12,
+      "total_time_min": 10,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 6,
+          "used_mass_kg": 6,
+          "used_time_min": 6,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 10,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_B",
+      "elapsed_ms": 0.0975,
+      "urgent_count": 1,
+      "total_mass_kg": 12,
+      "total_time_min": 9,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "C"
+        ],
+        "T2": [
+          "A"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "C"
+        ],
+        "T2": [
+          "A"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6,
+          "used_time_min": 5,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 6,
+          "used_mass_kg": 6,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 10,
+      "matches_reference_urgent": false,
+      "matches_reference_mass": true,
+      "matches_reference_time": false,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_C",
+      "elapsed_ms": 0.996542,
+      "urgent_count": 2,
+      "total_mass_kg": 12.0,
+      "total_time_min": 10.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 6,
+          "used_mass_kg": 6.0,
+          "used_time_min": 6.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 10,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.012584,
+      "urgent_count": 1,
+      "total_mass_kg": 6,
+      "total_time_min": 4,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 1,
+          "used_mass_kg": 0,
+          "used_time_min": 0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 6,
+      "reference_total_time_min": 4,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.10425,
+      "urgent_count": 1,
+      "total_mass_kg": 6,
+      "total_time_min": 4,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 1,
+          "used_mass_kg": 0,
+          "used_time_min": 0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 6,
+      "reference_total_time_min": 4,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.833459,
+      "urgent_count": 1,
+      "total_mass_kg": 6.0,
+      "total_time_min": 4.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 1,
+          "used_mass_kg": 0.0,
+          "used_time_min": 0.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 6,
+      "reference_total_time_min": 4,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.010792,
+      "urgent_count": 1,
+      "total_mass_kg": 6,
+      "total_time_min": 4,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "planned_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 1,
+          "used_mass_kg": 0,
+          "used_time_min": 0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 6,
+      "reference_total_time_min": 4,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.05325,
+      "urgent_count": 1,
+      "total_mass_kg": 6,
+      "total_time_min": 4,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "planned_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 1,
+          "used_mass_kg": 0,
+          "used_time_min": 0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 6,
+      "reference_total_time_min": 4,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "mass_bound",
+      "shift_name": "Жесткое ограничение по массе",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.315208,
+      "urgent_count": 1,
+      "total_mass_kg": 6.0,
+      "total_time_min": 4.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "planned_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 6,
+          "max_time_min": 5,
+          "used_mass_kg": 6.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 6,
+          "max_time_min": 1,
+          "used_mass_kg": 0.0,
+          "used_time_min": 0.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 6,
+      "reference_total_time_min": 4,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_A",
+      "elapsed_ms": 0.016375,
+      "urgent_count": 2,
+      "total_mass_kg": 11,
+      "total_time_min": 18,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B",
+          "E"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B",
+          "E"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 5,
+          "used_time_min": 8,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "C",
+        "D"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 19,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": false,
+      "matches_reference_time": false,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_B",
+      "elapsed_ms": 0.115375,
+      "urgent_count": 2,
+      "total_mass_kg": 12,
+      "total_time_min": 19,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "B",
+          "E"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "B",
+          "E"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6,
+          "used_time_min": 9,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "A",
+        "D"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 19,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_C",
+      "elapsed_ms": 1.088083,
+      "urgent_count": 2,
+      "total_mass_kg": 12.0,
+      "total_time_min": 19.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "B",
+          "E"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "B",
+          "E"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6.0,
+          "used_time_min": 10.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6.0,
+          "used_time_min": 9.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "A",
+        "D"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 19,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.013458,
+      "urgent_count": 1,
+      "total_mass_kg": 8,
+      "total_time_min": 12,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 5,
+          "used_time_min": 8,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 5,
+          "used_mass_kg": 3,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 9,
+      "reference_total_time_min": 13,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": false,
+      "matches_reference_time": false,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.087834,
+      "urgent_count": 1,
+      "total_mass_kg": 9,
+      "total_time_min": 13,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "C"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "C"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6,
+          "used_time_min": 9,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 5,
+          "used_mass_kg": 3,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "A",
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 9,
+      "reference_total_time_min": 13,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.863916,
+      "urgent_count": 1,
+      "total_mass_kg": 9.0,
+      "total_time_min": 13.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "C"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "C"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6.0,
+          "used_time_min": 9.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 5,
+          "used_mass_kg": 3.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "A",
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 9,
+      "reference_total_time_min": 13,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.01225,
+      "urgent_count": 1,
+      "total_mass_kg": 9,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "B",
+          "E"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "E"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "B"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 5,
+          "used_mass_kg": 3,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "A",
+        "C"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 9,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.045708,
+      "urgent_count": 1,
+      "total_mass_kg": 9,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "B",
+          "E"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "E"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "B"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 5,
+          "used_mass_kg": 3,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "A",
+        "C"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 9,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "time_bound",
+      "shift_name": "Жесткое ограничение по времени",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.329959,
+      "urgent_count": 1,
+      "total_mass_kg": 9.0,
+      "total_time_min": 14.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "B",
+          "E"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "E"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "B"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 20,
+          "max_time_min": 10,
+          "used_mass_kg": 6.0,
+          "used_time_min": 10.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 20,
+          "max_time_min": 5,
+          "used_mass_kg": 3.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "A",
+        "C"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 9,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_A",
+      "elapsed_ms": 0.011625,
+      "urgent_count": 2,
+      "total_mass_kg": 20,
+      "total_time_min": 20,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 20,
+      "reference_total_time_min": 20,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_B",
+      "elapsed_ms": 0.084,
+      "urgent_count": 2,
+      "total_mass_kg": 20,
+      "total_time_min": 20,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "B"
+        ],
+        "T2": [
+          "A"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "B"
+        ],
+        "T2": [
+          "A"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 20,
+      "reference_total_time_min": 20,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_C",
+      "elapsed_ms": 0.912541,
+      "urgent_count": 2,
+      "total_mass_kg": 20.0,
+      "total_time_min": 20.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "B"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10.0,
+          "used_time_min": 10.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10.0,
+          "used_time_min": 10.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "C",
+        "D",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 20,
+      "reference_total_time_min": 20,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.011875,
+      "urgent_count": 1,
+      "total_mass_kg": 14,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 5,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.0815,
+      "urgent_count": 1,
+      "total_mass_kg": 14,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 5,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.887333,
+      "urgent_count": 1,
+      "total_mass_kg": 14.0,
+      "total_time_min": 14.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10.0,
+          "used_time_min": 10.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 5,
+          "used_mass_kg": 4.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.011375,
+      "urgent_count": 1,
+      "total_mass_kg": 14,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 5,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.044667,
+      "urgent_count": 1,
+      "total_mass_kg": 14,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10,
+          "used_time_min": 10,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 5,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "exact_fill",
+      "shift_name": "Точное заполнение лимитов",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.319625,
+      "urgent_count": 1,
+      "total_mass_kg": 14.0,
+      "total_time_min": 14.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "D"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [],
+        "T2": [
+          "D"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 10,
+          "max_time_min": 10,
+          "used_mass_kg": 10.0,
+          "used_time_min": 10.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 5,
+          "used_mass_kg": 4.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "C",
+        "E"
+      ],
+      "reference_urgent_count": 1,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_A",
+      "elapsed_ms": 0.01675,
+      "urgent_count": 2,
+      "total_mass_kg": 14,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C",
+          "E"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C",
+          "E"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 8,
+          "used_time_min": 8,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 9,
+          "used_mass_kg": 6,
+          "used_time_min": 6,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_B",
+      "elapsed_ms": 0.083208,
+      "urgent_count": 2,
+      "total_mass_kg": 14,
+      "total_time_min": 14,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "D",
+          "E"
+        ],
+        "T2": [
+          "A",
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "D",
+          "E"
+        ],
+        "T2": [
+          "A",
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 5,
+          "used_time_min": 5,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 9,
+          "used_mass_kg": 9,
+          "used_time_min": 9,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_1",
+      "scenario_name": "Исходная смена",
+      "mode": "mode_C",
+      "elapsed_ms": 1.032292,
+      "urgent_count": 2,
+      "total_mass_kg": 14.0,
+      "total_time_min": 14.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": [
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 5.0,
+          "used_time_min": 5.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 9,
+          "used_mass_kg": 9.0,
+          "used_time_min": 9.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 14,
+      "reference_total_time_min": 14,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.012375,
+      "urgent_count": 2,
+      "total_mass_kg": 12,
+      "total_time_min": 12,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 8,
+          "used_time_min": 8,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 4,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 12,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.083708,
+      "urgent_count": 2,
+      "total_mass_kg": 12,
+      "total_time_min": 12,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 8,
+          "used_time_min": 8,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 4,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 12,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_2",
+      "scenario_name": "Снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.897208,
+      "urgent_count": 2,
+      "total_mass_kg": 12.0,
+      "total_time_min": 12.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 8.0,
+          "used_time_min": 8.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 4,
+          "used_mass_kg": 4.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 12,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_A",
+      "elapsed_ms": 0.011834,
+      "urgent_count": 2,
+      "total_mass_kg": 12,
+      "total_time_min": 12,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 8,
+          "used_time_min": 8,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 4,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 12,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_B",
+      "elapsed_ms": 0.04775,
+      "urgent_count": 2,
+      "total_mass_kg": 12,
+      "total_time_min": 12,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 8,
+          "used_time_min": 8,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 4,
+          "used_mass_kg": 4,
+          "used_time_min": 4,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 12,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    },
+    {
+      "shift_id": "unreachable_point",
+      "shift_name": "Недоступная срочная точка",
+      "scenario_id": "run_3",
+      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "mode": "mode_C",
+      "elapsed_ms": 0.36225,
+      "urgent_count": 2,
+      "total_mass_kg": 12.0,
+      "total_time_min": 12.0,
+      "assigned_ids_by_truck": {
+        "T1": [
+          "A",
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "planned_ids_by_truck": {
+        "T1": [
+          "D"
+        ],
+        "T2": [
+          "C"
+        ]
+      },
+      "completed_ids_by_truck": {
+        "T1": [
+          "A"
+        ],
+        "T2": []
+      },
+      "truck_usage_by_truck": {
+        "T1": {
+          "max_mass_kg": 8,
+          "max_time_min": 8,
+          "used_mass_kg": 8.0,
+          "used_time_min": 8.0,
+          "limit_exceeded": false
+        },
+        "T2": {
+          "max_mass_kg": 10,
+          "max_time_min": 4,
+          "used_mass_kg": 4.0,
+          "used_time_min": 4.0,
+          "limit_exceeded": false
+        }
+      },
+      "deferred_ids": [
+        "B",
+        "E"
+      ],
+      "reference_urgent_count": 2,
+      "reference_total_mass_kg": 12,
+      "reference_total_time_min": 12,
+      "matches_reference_urgent": true,
+      "matches_reference_mass": true,
+      "matches_reference_time": true,
+      "valid": true,
+      "violations": []
+    }
+  ]
+}
