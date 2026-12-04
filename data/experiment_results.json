@@ -23,7 +23,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_A",
-      "elapsed_ms": 0.018791,
+      "elapsed_ms": 0.023459,
       "urgent_count": 2,
       "total_mass_kg": 12,
       "total_time_min": 10,
@@ -75,7 +75,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
@@ -83,7 +83,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_B",
-      "elapsed_ms": 0.0975,
+      "elapsed_ms": 0.125708,
       "urgent_count": 1,
       "total_mass_kg": 12,
       "total_time_min": 9,
@@ -135,7 +135,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": false,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
@@ -143,7 +143,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_C",
-      "elapsed_ms": 0.996542,
+      "elapsed_ms": 1.065458,
       "urgent_count": 2,
       "total_mass_kg": 12.0,
       "total_time_min": 10.0,
@@ -195,15 +195,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
       "shift_name": "Жесткое ограничение по массе",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.012584,
+      "elapsed_ms": 0.015916,
       "urgent_count": 1,
       "total_mass_kg": 6,
       "total_time_min": 4,
@@ -252,15 +252,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
       "shift_name": "Жесткое ограничение по массе",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.10425,
+      "elapsed_ms": 0.142375,
       "urgent_count": 1,
       "total_mass_kg": 6,
       "total_time_min": 4,
@@ -309,15 +309,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
       "shift_name": "Жесткое ограничение по массе",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.833459,
+      "elapsed_ms": 0.988542,
       "urgent_count": 1,
       "total_mass_kg": 6.0,
       "total_time_min": 4.0,
@@ -366,15 +366,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
       "shift_name": "Жесткое ограничение по массе",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.010792,
+      "elapsed_ms": 0.014334,
       "urgent_count": 1,
       "total_mass_kg": 6,
       "total_time_min": 4,
@@ -423,15 +423,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
       "shift_name": "Жесткое ограничение по массе",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.05325,
+      "elapsed_ms": 0.076167,
       "urgent_count": 1,
       "total_mass_kg": 6,
       "total_time_min": 4,
@@ -480,15 +480,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "mass_bound",
       "shift_name": "Жесткое ограничение по массе",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.315208,
+      "elapsed_ms": 0.3595,
       "urgent_count": 1,
       "total_mass_kg": 6.0,
       "total_time_min": 4.0,
@@ -537,7 +537,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
@@ -545,7 +545,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_A",
-      "elapsed_ms": 0.016375,
+      "elapsed_ms": 0.015792,
       "urgent_count": 2,
       "total_mass_kg": 11,
       "total_time_min": 18,
@@ -598,7 +598,7 @@
       "matches_reference_mass": false,
       "matches_reference_time": false,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
@@ -606,7 +606,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_B",
-      "elapsed_ms": 0.115375,
+      "elapsed_ms": 0.117,
       "urgent_count": 2,
       "total_mass_kg": 12,
       "total_time_min": 19,
@@ -659,7 +659,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
@@ -667,7 +667,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_C",
-      "elapsed_ms": 1.088083,
+      "elapsed_ms": 1.110708,
       "urgent_count": 2,
       "total_mass_kg": 12.0,
       "total_time_min": 19.0,
@@ -720,15 +720,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
       "shift_name": "Жесткое ограничение по времени",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.013458,
+      "elapsed_ms": 0.015041,
       "urgent_count": 1,
       "total_mass_kg": 8,
       "total_time_min": 12,
@@ -780,15 +780,15 @@
       "matches_reference_mass": false,
       "matches_reference_time": false,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
       "shift_name": "Жесткое ограничение по времени",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.087834,
+      "elapsed_ms": 0.117458,
       "urgent_count": 1,
       "total_mass_kg": 9,
       "total_time_min": 13,
@@ -840,15 +840,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
       "shift_name": "Жесткое ограничение по времени",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.863916,
+      "elapsed_ms": 1.024,
       "urgent_count": 1,
       "total_mass_kg": 9.0,
       "total_time_min": 13.0,
@@ -900,15 +900,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
       "shift_name": "Жесткое ограничение по времени",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.01225,
+      "elapsed_ms": 0.015125,
       "urgent_count": 1,
       "total_mass_kg": 9,
       "total_time_min": 14,
@@ -962,15 +962,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
       "shift_name": "Жесткое ограничение по времени",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.045708,
+      "elapsed_ms": 0.061875,
       "urgent_count": 1,
       "total_mass_kg": 9,
       "total_time_min": 14,
@@ -1024,15 +1024,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "time_bound",
       "shift_name": "Жесткое ограничение по времени",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.329959,
+      "elapsed_ms": 0.35625,
       "urgent_count": 1,
       "total_mass_kg": 9.0,
       "total_time_min": 14.0,
@@ -1086,7 +1086,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
@@ -1094,7 +1094,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_A",
-      "elapsed_ms": 0.011625,
+      "elapsed_ms": 0.014292,
       "urgent_count": 2,
       "total_mass_kg": 20,
       "total_time_min": 20,
@@ -1146,7 +1146,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
@@ -1154,7 +1154,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_B",
-      "elapsed_ms": 0.084,
+      "elapsed_ms": 0.11575,
       "urgent_count": 2,
       "total_mass_kg": 20,
       "total_time_min": 20,
@@ -1206,7 +1206,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
@@ -1214,7 +1214,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_C",
-      "elapsed_ms": 0.912541,
+      "elapsed_ms": 1.117209,
       "urgent_count": 2,
       "total_mass_kg": 20.0,
       "total_time_min": 20.0,
@@ -1266,15 +1266,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
       "shift_name": "Точное заполнение лимитов",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.011875,
+      "elapsed_ms": 0.014084,
       "urgent_count": 1,
       "total_mass_kg": 14,
       "total_time_min": 14,
@@ -1326,15 +1326,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
       "shift_name": "Точное заполнение лимитов",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.0815,
+      "elapsed_ms": 0.109959,
       "urgent_count": 1,
       "total_mass_kg": 14,
       "total_time_min": 14,
@@ -1386,15 +1386,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
       "shift_name": "Точное заполнение лимитов",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.887333,
+      "elapsed_ms": 1.010208,
       "urgent_count": 1,
       "total_mass_kg": 14.0,
       "total_time_min": 14.0,
@@ -1446,15 +1446,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
       "shift_name": "Точное заполнение лимитов",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.011375,
+      "elapsed_ms": 0.013875,
       "urgent_count": 1,
       "total_mass_kg": 14,
       "total_time_min": 14,
@@ -1506,15 +1506,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
       "shift_name": "Точное заполнение лимитов",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.044667,
+      "elapsed_ms": 0.060416,
       "urgent_count": 1,
       "total_mass_kg": 14,
       "total_time_min": 14,
@@ -1566,15 +1566,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "exact_fill",
       "shift_name": "Точное заполнение лимитов",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.319625,
+      "elapsed_ms": 0.349083,
       "urgent_count": 1,
       "total_mass_kg": 14.0,
       "total_time_min": 14.0,
@@ -1626,7 +1626,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
@@ -1634,7 +1634,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_A",
-      "elapsed_ms": 0.01675,
+      "elapsed_ms": 0.015791,
       "urgent_count": 2,
       "total_mass_kg": 14,
       "total_time_min": 14,
@@ -1688,7 +1688,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
@@ -1696,7 +1696,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_B",
-      "elapsed_ms": 0.083208,
+      "elapsed_ms": 0.103084,
       "urgent_count": 2,
       "total_mass_kg": 14,
       "total_time_min": 14,
@@ -1750,7 +1750,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
@@ -1758,7 +1758,7 @@
       "scenario_id": "run_1",
       "scenario_name": "Исходная смена",
       "mode": "mode_C",
-      "elapsed_ms": 1.032292,
+      "elapsed_ms": 1.1105,
       "urgent_count": 2,
       "total_mass_kg": 14.0,
       "total_time_min": 14.0,
@@ -1812,15 +1812,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
       "shift_name": "Недоступная срочная точка",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.012375,
+      "elapsed_ms": 0.014375,
       "urgent_count": 2,
       "total_mass_kg": 12,
       "total_time_min": 12,
@@ -1873,15 +1873,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
       "shift_name": "Недоступная срочная точка",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.083708,
+      "elapsed_ms": 0.112625,
       "urgent_count": 2,
       "total_mass_kg": 12,
       "total_time_min": 12,
@@ -1934,15 +1934,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
       "shift_name": "Недоступная срочная точка",
       "scenario_id": "run_2",
-      "scenario_name": "Снижение времени T2 на 5 минут",
+      "scenario_name": "Лимит времени T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.897208,
+      "elapsed_ms": 1.055625,
       "urgent_count": 2,
       "total_mass_kg": 12.0,
       "total_time_min": 12.0,
@@ -1995,15 +1995,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
       "shift_name": "Недоступная срочная точка",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_A",
-      "elapsed_ms": 0.011834,
+      "elapsed_ms": 0.014166,
       "urgent_count": 2,
       "total_mass_kg": 12,
       "total_time_min": 12,
@@ -2057,15 +2057,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
       "shift_name": "Недоступная срочная точка",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_B",
-      "elapsed_ms": 0.04775,
+      "elapsed_ms": 0.062792,
       "urgent_count": 2,
       "total_mass_kg": 12,
       "total_time_min": 12,
@@ -2119,15 +2119,15 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     },
     {
       "shift_id": "unreachable_point",
       "shift_name": "Недоступная срочная точка",
       "scenario_id": "run_3",
-      "scenario_name": "Выполнена первая точка плана C + снижение времени T2 на 5 минут",
+      "scenario_name": "Первая точка плана C выполнена; лимит T2 снижен на 5 минут",
       "mode": "mode_C",
-      "elapsed_ms": 0.36225,
+      "elapsed_ms": 0.373667,
       "urgent_count": 2,
       "total_mass_kg": 12.0,
       "total_time_min": 12.0,
@@ -2181,7 +2181,7 @@
       "matches_reference_mass": true,
       "matches_reference_time": true,
       "valid": true,
-      "violations": []
+      "validation_issues": []
     }
   ]
 }
