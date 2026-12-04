@@ -1,0 +1,34 @@
+[
+  {
+    "id": "A",
+    "name": "Корпус 1",
+    "material": "Бумага",
+    "fill_pct": 90,
+    "mass_kg": 30,
+    "time_min": 15
+  },
+  {
+    "id": "B",
+    "name": "Столовая",
+    "material": "Пластик",
+    "fill_pct": 95,
+    "mass_kg": 20,
+    "time_min": 20
+  },
+  {
+    "id": "C",
+    "name": "Общежитие",
+    "material": "Стекло",
+    "fill_pct": 88,
+    "mass_kg": 25,
+    "time_min": 15
+  },
+  {
+    "id": "D",
+    "name": "Корпус 2",
+    "material": "Бумага",
+    "fill_pct": 60,
+    "mass_kg": 10,
+    "time_min": 10
+  }
+]
