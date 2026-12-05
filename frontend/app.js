@@ -68,25 +68,25 @@
     elements.body.innerHTML = state.points.map((point, index) => {
       const urgent = Number(point.fill_pct) >= 85;
       const fields = [
-        ["id", "text", "w-[58px]"],
-        ["name", "text", "w-[118px]"],
-        ["material", "text", "w-[92px]"],
-        ["fill_pct", "number", "w-[76px]"],
-        ["mass_kg", "number", "w-[76px]"],
-        ["time_min", "number", "w-[76px]"],
+        ["id", "text"],
+        ["name", "text"],
+        ["material", "text"],
+        ["fill_pct", "number"],
+        ["mass_kg", "number"],
+        ["time_min", "number"],
       ];
-      const cells = fields.map(([field, type, width]) => {
+      const cells = fields.map(([field, type]) => {
         const numeric = type === "number" ? ' min="0" step="any"' : "";
         const urgencyBadge = field === "fill_pct"
-          ? `<span class="urgency-badge ${urgent ? "" : "hidden"} ml-1 inline-flex whitespace-nowrap rounded-full bg-[#fff0ed] px-2 py-1 text-[9px] font-extrabold tracking-wide text-[#c45445]">СРОЧНО</span>`
+          ? `<span class="urgent-badge urgency-badge ${urgent ? "" : "hidden"}">Срочно</span>`
           : "";
-        return `<td class="px-3 py-2.5">
-          <div class="flex items-center"><input class="table-input ${width} rounded-md border border-transparent bg-transparent px-2 py-1.5 text-xs font-semibold text-[#334238] transition hover:border-[#dce6d8] hover:bg-[#fbfcfa] focus:border-[#8eae88]" type="${type}" value="${escapeHtml(point[field])}" data-point-index="${index}" data-field="${field}"${numeric} aria-label="${escapeHtml(field)} точки ${escapeHtml(point.id)}">${urgencyBadge}</div>
+        return `<td>
+          <div class="field-wrap"><input class="table-input" type="${type}" value="${escapeHtml(point[field])}" data-point-index="${index}" data-field="${field}"${numeric} aria-label="${escapeHtml(field)} точки ${escapeHtml(point.id)}">${urgencyBadge}</div>
         </td>`;
       }).join("");
-      return `<tr data-point-row="${index}" class="transition hover:bg-[#fbfcfa]">
+      return `<tr data-point-row="${index}">
         ${cells}
-        <td class="px-3 py-2.5 text-right"><button type="button" class="rounded-md p-1.5 text-[#9aa59b] transition hover:bg-[#fff0ed] hover:text-[#bd5146]" data-delete-index="${index}" aria-label="Удалить точку ${escapeHtml(point.id)}"><svg viewBox="0 0 20 20" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 6h12M8 6V4h4v2m-6 0 .7 10h6.6L14 6m-5 3v4m2-4v4"/></svg></button></td>
+        <td><button type="button" class="remove-point" data-delete-index="${index}" aria-label="Удалить точку ${escapeHtml(point.id)}"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 6h12M8 6V4h4v2m-6 0 .7 10h6.6L14 6m-5 3v4m2-4v4"/></svg></button></td>
       </tr>`;
     }).join("");
     elements.count.textContent = `${state.points.length} ${state.points.length === 1 ? "точка" : state.points.length >= 2 && state.points.length <= 4 ? "точки" : "точек"}`;
@@ -96,20 +96,20 @@
     const activeKeys = state.mode === "single" ? ["truck_1"] : ["truck_1", "truck_2"];
     elements.settings.innerHTML = activeKeys.map((key) => {
       const truck = state.trucks[key];
-      return `<div class="rounded-xl border border-[#e8eee5] bg-[#fbfcfa] p-4">
-        <div class="mb-3 flex items-center justify-between">
-          <span class="text-sm font-extrabold text-[#304a35]">${escapeHtml(truck.name)}</span>
-          <span class="rounded-md bg-[#edf3e9] px-2 py-1 text-[10px] font-bold text-[#68806a]">${escapeHtml(truck.id)}</span>
+      return `<div class="truck">
+        <div class="row">
+          <strong>${escapeHtml(truck.name)}</strong>
+          <span class="tag">${escapeHtml(truck.id)}</span>
         </div>
-        <div class="grid grid-cols-2 gap-3">
-          <label class="block"><span class="mb-1.5 block text-[10px] font-bold uppercase tracking-wide text-[#879288]">Масса, кг</span><input type="number" min="0" step="any" value="${escapeHtml(truck.max_mass_kg)}" data-truck-key="${key}" data-limit="max_mass_kg" class="w-full rounded-lg border border-[#e1e9de] bg-white px-3 py-2.5 text-sm font-bold text-[#273b2c] outline-none transition focus:border-[#83a87a] focus:ring-2 focus:ring-[#e5f0e0]"></label>
-          <label class="block"><span class="mb-1.5 block text-[10px] font-bold uppercase tracking-wide text-[#879288]">Время, мин</span><input type="number" min="0" step="any" value="${escapeHtml(truck.max_time_min)}" data-truck-key="${key}" data-limit="max_time_min" class="w-full rounded-lg border border-[#e1e9de] bg-white px-3 py-2.5 text-sm font-bold text-[#273b2c] outline-none transition focus:border-[#83a87a] focus:ring-2 focus:ring-[#e5f0e0]"></label>
+        <div class="two">
+          <label><span class="label">Масса, кг</span><input type="number" min="0" step="any" value="${escapeHtml(truck.max_mass_kg)}" data-truck-key="${key}" data-limit="max_mass_kg"></label>
+          <label><span class="label">Время, мин</span><input type="number" min="0" step="any" value="${escapeHtml(truck.max_time_min)}" data-truck-key="${key}" data-limit="max_time_min"></label>
         </div>
       </div>`;
     }).join("");
     document.querySelectorAll(".mode-button").forEach((button) => {
       const active = button.dataset.mode === state.mode;
-      button.className = `mode-button rounded-lg px-4 py-2 text-sm font-bold transition ${active ? "bg-white text-[#2e7140] shadow-sm" : "text-[#778479] hover:text-[#395d40]"}`;
+      button.className = `mode-button ${active ? "on" : ""}`;
       button.setAttribute("aria-pressed", String(active));
     });
     elements.heroMode.textContent = state.mode === "single" ? "1 машина" : "2 машины";
@@ -118,20 +118,19 @@
   function renderInitialConditions(conditions) {
     if (!conditions) return "";
     const trucks = conditions.trucks.map((truck) =>
-      `<span class="rounded-lg border border-[#e7ece4] bg-[#fafcf9] px-2.5 py-1.5 text-[10px] font-semibold text-[#68766a]">${escapeHtml(truck.id)} · ${formatNumber(truck.max_mass_kg)} кг / ${formatNumber(truck.max_time_min)} мин</span>`
+      `<span class="condition">${escapeHtml(truck.id)} · ${formatNumber(truck.max_mass_kg)} кг / ${formatNumber(truck.max_time_min)} мин</span>`
     ).join("");
-    return `<div class="flex flex-wrap items-center gap-2"><span class="mr-1 text-[10px] font-bold uppercase tracking-wider text-[#879387]">Условия расчёта</span><span class="rounded-lg border border-[#e7ece4] bg-[#fafcf9] px-2.5 py-1.5 text-[10px] font-semibold text-[#68766a]">${conditions.mode === "single" ? "1 машина" : "2 машины"}</span>${trucks}</div>`;
+    return `<span class="label">Условия расчёта</span><span class="condition">${conditions.mode === "single" ? "1 машина" : "2 машины"}</span>${trucks}`;
   }
 
   function progressBar(label, used, limit, remaining, tone) {
     const safeLimit = Number(limit) || 0;
     const safeUsed = Number(used) || 0;
     const percent = safeLimit > 0 ? Math.min(100, Math.max(0, (safeUsed / safeLimit) * 100)) : safeUsed > 0 ? 100 : 0;
-    const color = tone === "time" ? "bg-[#7096bc]" : "bg-[#62a16c]";
-    return `<div>
-      <div class="mb-2 flex items-center justify-between gap-2"><span class="text-xs font-bold text-[#637166]">${label}</span><span class="text-xs font-extrabold tabular-nums text-[#2d3d31]">${formatNumber(used)} <span class="font-medium text-[#929c92]">/ ${formatNumber(limit)}</span></span></div>
-      <div class="h-2 overflow-hidden rounded-full bg-[#edf1eb]"><div class="${color} h-full rounded-full transition-all" style="width:${percent}%"></div></div>
-      <p class="mt-1.5 text-[10px] text-[#8a958a]">Остаток: <span class="font-bold tabular-nums text-[#657468]">${formatNumber(remaining)}</span></p>
+    return `<div class="bar-item">
+      <div class="bar-title"><span>${label}</span><strong>${formatNumber(used)} / ${formatNumber(limit)}</strong></div>
+      <div class="bar"><div class="bar-fill ${tone === "time" ? "time" : ""}" style="width:${percent}%"></div></div>
+      <small>Остаток: <strong>${formatNumber(remaining)}</strong></small>
     </div>`;
   }
 
@@ -143,35 +142,33 @@
     const stops = ids.map((id) => {
       const point = pointById.get(String(id));
       const isCompleted = completed.includes(id);
-      return `<li class="flex items-center justify-between gap-3 rounded-xl border ${isCompleted ? "border-[#d9ead9] bg-[#f5faf3]" : "border-[#edf0eb] bg-white"} px-3 py-2.5">
-        <div class="flex min-w-0 items-center gap-2.5">
-          <span class="grid h-7 w-7 shrink-0 place-items-center rounded-lg ${isCompleted ? "bg-[#e2f1df] text-[#43824d]" : "bg-[#f0f4ee] text-[#5b765f]"} text-[10px] font-extrabold">${escapeHtml(id)}</span>
-          <span class="min-w-0"><span class="block truncate text-xs font-bold text-[#35463a]">${escapeHtml(point ? point.name : id)}</span><span class="block truncate text-[10px] text-[#8b978c]">${escapeHtml(point ? point.material : "Точка смены")}</span></span>
-        </div>
-        <button type="button" class="shrink-0 rounded-full px-2.5 py-1 text-[10px] font-bold transition ${isCompleted ? "bg-[#e2f1df] text-[#3d7b46] hover:bg-[#d4e9d1]" : "border border-[#e3eae1] text-[#6e7c70] hover:border-[#b8d2b4] hover:text-[#397244]"}" data-toggle-completed="${escapeHtml(truck.id)}" data-point-id="${escapeHtml(id)}">${isCompleted ? "✓ Выполнено · снять" : "Отметить выполненной"}</button>
+      return `<li class="stop ${isCompleted ? "completed" : ""}">
+        <span class="letter">${escapeHtml(id)}</span>
+        <span class="stop-copy"><strong>${escapeHtml(point ? point.name : id)}</strong><small>${escapeHtml(point ? point.material : "Точка смены")}</small></span>
+        <button type="button" class="completion-toggle ${isCompleted ? "completed" : ""}" data-toggle-completed="${escapeHtml(truck.id)}" data-point-id="${escapeHtml(id)}">${isCompleted ? "✓ Выполнено · снять" : "Отметить выполненной"}</button>
       </li>`;
     }).join("");
     const exceeded = truck.limit_exceeded === true;
     const massExcess = truck.mass_excess_kg ?? truck.mass_excess ?? 0;
     const timeExcess = truck.time_excess_min ?? truck.time_excess ?? 0;
-    const warning = exceeded ? `<div class="mb-4 rounded-xl border border-[#f1b6ae] bg-[#fff0ed] p-3.5">
-      <div class="flex items-start gap-2.5"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#f9d4ce] text-xs font-black text-[#b23c31]">!</span><div><p class="text-xs font-extrabold text-[#a4382e]">Лимит превышен — новые точки заблокированы</p><p class="mt-1 text-[11px] leading-5 text-[#a84e43]">Перерасход: ${formatNumber(massExcess)} кг по массе · ${formatNumber(timeExcess)} мин по времени.</p></div></div>
+    const warning = exceeded ? `<div class="limit-warning">
+      <strong>Лимит превышен — новые точки заблокированы</strong>
+      <p>Перерасход: ${formatNumber(massExcess)} кг по массе · ${formatNumber(timeExcess)} мин по времени.</p>
     </div>` : "";
-    return `<article class="overflow-hidden rounded-2xl border border-[#e2eae0] bg-white shadow-sm">
-      <div class="flex items-center justify-between border-b border-[#edf1eb] px-5 py-4">
-        <div class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-xl bg-[#edf4e9] text-[#47774d]"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7h12v10H3zM15 11h3l3 3v3h-6z"/><circle cx="7" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg></span><span><span class="block text-sm font-extrabold text-[#293d2e]">${escapeHtml(truck.name || `Машина ${index + 1}`)}</span><span class="block text-[10px] font-semibold uppercase tracking-wider text-[#8a968a]">${escapeHtml(truck.id || `T${index + 1}`)} · маршрут</span></span></div>
-        <span class="rounded-full ${exceeded ? "bg-[#fff0ed] text-[#ae493e]" : "bg-[#edf4e9] text-[#557b59]"} px-2.5 py-1 text-[10px] font-extrabold">${ids.length} ${ids.length === 1 ? "точка" : "точек"}</span>
+    return `<article class="card truck-plan">
+      <div class="truck-plan-header">
+        <span class="truck-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h12v10H3zM15 11h3l3 3v3h-6z"/><circle cx="7" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg></span>
+        <span class="truck-plan-title"><strong>${escapeHtml(truck.name || `Машина ${index + 1}`)}</strong><small>${escapeHtml(truck.id || `T${index + 1}`)} · маршрут</small></span>
+        <span class="point-count">${ids.length} ${ids.length === 1 ? "точка" : "точек"}</span>
       </div>
-      <div class="p-5">
-        ${warning}
-        <div class="grid gap-4 sm:grid-cols-2">
+      ${warning}
+      <div class="bars">
           ${progressBar("Загрузка по массе", truck.used_mass_kg, truck.max_mass_kg, truck.remaining_mass_kg, "mass")}
           ${progressBar("Время в рейсе", truck.used_time_min, truck.max_time_min, truck.remaining_time_min, "time")}
-        </div>
-        <div class="mt-5 border-t border-[#edf1eb] pt-4">
-          <div class="mb-2.5 flex items-center justify-between"><h3 class="text-xs font-extrabold text-[#435347]">Точки в рейсе</h3><span class="text-[10px] text-[#96a096]">${ids.length ? "Отметьте выполнение по факту" : "Пока нет заездов"}</span></div>
-          ${ids.length ? `<ul class="space-y-2">${stops}</ul>` : `<p class="rounded-xl bg-[#f8faf7] px-3 py-4 text-center text-xs text-[#99a299]">Для этой машины нет назначенных точек.</p>`}
-        </div>
+      </div>
+      <div class="stops">
+        <div class="stops-heading">Точки в рейсе <span>${ids.length ? "· Отметьте выполнение по факту" : "· Пока нет заездов"}</span></div>
+        ${ids.length ? `<ul>${stops}</ul>` : `<p class="empty-plan">Для этой машины нет назначенных точек.</p>`}
       </div>
     </article>`;
   }
@@ -188,19 +185,19 @@
 
   function renderDeferred(deferred) {
     if (!deferred.length) {
-      return `<div class="rounded-2xl border border-[#dcebdd] bg-[#f5faf3] px-5 py-4"><p class="text-sm font-extrabold text-[#42774a]">Все точки распределены</p><p class="mt-1 text-xs text-[#78907b]">Отложенных заездов нет.</p></div>`;
+      return `<div class="card deferred-card"><strong>Все точки распределены</strong><p class="muted">Отложенных заездов нет.</p></div>`;
     }
     const items = deferred.map((point) => {
       const urgent = point.is_urgent === true;
       const reason = reasonText(point.reason);
-      return `<li class="flex items-start gap-3 rounded-xl border ${urgent ? "border-[#f2d3ce] bg-[#fff9f7]" : "border-[#edf0eb] bg-white"} p-3">
-        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg ${urgent ? "bg-[#fde9e5] text-[#ba5549]" : "bg-[#f0f3ee] text-[#7b897c]"} text-[10px] font-extrabold">${escapeHtml(point.id)}</span>
-        <span class="min-w-0 flex-1"><span class="flex flex-wrap items-center gap-2"><span class="text-xs font-extrabold text-[#3d4c40]">${escapeHtml(point.name || point.id)}</span>${urgent ? '<span class="rounded-full bg-[#fbe6e2] px-2 py-0.5 text-[9px] font-extrabold text-[#b34e42]">СРОЧНО</span>' : ""}</span><span class="mt-1 block text-[10px] leading-4 ${urgent ? "font-bold text-[#a4493e]" : "text-[#879287]"}">${escapeHtml(reason)}</span></span>
+      return `<li class="deferred-item ${urgent ? "urgent" : ""}">
+        <span class="letter">${escapeHtml(point.id)}</span>
+        <span><strong>${escapeHtml(point.name || point.id)} ${urgent ? '<span class="urgent-badge">Срочно</span>' : ""}</strong><p>${escapeHtml(reason)}</p></span>
       </li>`;
     }).join("");
-    return `<div class="rounded-2xl border border-[#e2eae0] bg-white p-5 shadow-sm">
-      <div class="mb-3 flex items-center justify-between"><div><p class="text-[10px] font-bold uppercase tracking-[.15em] text-[#879487]">Требуют внимания</p><h3 class="mt-1 text-sm font-extrabold text-[#344438]">Отложенные точки</h3></div><span class="rounded-full bg-[#f1f3ee] px-2.5 py-1 text-[10px] font-bold text-[#7b877c]">${deferred.length}</span></div>
-      <ul class="space-y-2">${items}</ul>
+    return `<div class="card deferred-card">
+      <div class="row deferred-header"><div><div class="eyebrow">ТРЕБУЮТ ВНИМАНИЯ</div><h3>Отложенные точки</h3></div><span class="deferred-count">${deferred.length}</span></div>
+      <ul>${items}</ul>
     </div>`;
   }
 
@@ -210,25 +207,25 @@
     const urgentCount = empty ? 0 : Number(summary.urgent_count || 0);
     const totalMass = empty ? 0 : Number(summary.total_mass_kg || 0);
     const totalTime = empty ? 0 : Number(summary.total_time_min || 0);
-    const metrics = `<div class="grid grid-cols-3 gap-2 sm:gap-3">
-      <div class="rounded-xl border border-[#e7ece4] bg-white px-3 py-3.5"><span class="block text-[9px] font-bold uppercase tracking-wider text-[#8a968a]">Срочные точки</span><span class="display mt-1.5 block text-2xl font-extrabold tabular-nums tracking-tight text-[#bd584b]">${formatNumber(urgentCount)}</span></div>
-      <div class="rounded-xl border border-[#e7ece4] bg-white px-3 py-3.5"><span class="block text-[9px] font-bold uppercase tracking-wider text-[#8a968a]">Общая масса</span><span class="display mt-1.5 block text-2xl font-extrabold tabular-nums tracking-tight text-[#2c5637]">${formatNumber(totalMass)}<small class="ml-1 text-xs font-bold text-[#829083]">кг</small></span></div>
-      <div class="rounded-xl border border-[#e7ece4] bg-white px-3 py-3.5"><span class="block text-[9px] font-bold uppercase tracking-wider text-[#8a968a]">Общее время</span><span class="display mt-1.5 block text-2xl font-extrabold tabular-nums tracking-tight text-[#2c5637]">${formatNumber(totalTime)}<small class="ml-1 text-xs font-bold text-[#829083]">мин</small></span></div>
+    const metrics = `<div class="stats">
+      <div class="stat-card"><span class="label">Срочные точки</span><strong style="color:var(--red)">${formatNumber(urgentCount)}</strong></div>
+      <div class="stat-card"><span class="label">Общая масса</span><strong>${formatNumber(totalMass)}</strong><small>кг</small></div>
+      <div class="stat-card"><span class="label">Общее время</span><strong>${formatNumber(totalTime)}</strong><small>мин</small></div>
     </div>`;
-    const emptyCard = empty ? `<div class="rounded-2xl border border-[#e1e9dc] bg-white p-5 shadow-sm">
-      <div class="flex items-start gap-3"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#f0f4ee] text-[#718072]"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg></span><div><h3 class="text-sm font-extrabold text-[#344438]">Нет выполнимых заездов</h3><p class="mt-1 text-xs leading-5 text-[#7e8b80]">${escapeHtml(summary.empty_reason || "При заданных лимитах ни одна точка не может быть включена в рейс.")}</p></div></div>
+    const emptyCard = empty ? `<div class="card empty-plan">
+      <h3>Нет выполнимых заездов</h3><p>${escapeHtml(summary.empty_reason || "При заданных лимитах ни одна точка не может быть включена в рейс.")}</p>
     </div>` : "";
     const trucks = (plan.trucks || []).map(renderTruckCard).join("");
     const deferred = renderDeferred(plan.deferred || []);
     elements.result.innerHTML = `<section aria-label="Сводка и план">
       ${metrics}
-      <div class="mt-3 rounded-xl border border-[#e7ece4] bg-white px-3 py-2.5">${renderInitialConditions(conditions)}</div>
+      <div class="conditions">${renderInitialConditions(conditions)}</div>
       ${emptyCard}
-      ${trucks ? `<div class="space-y-4">${trucks}</div>` : ""}
+      ${trucks}
       ${deferred}
     </section>`;
     elements.status.textContent = empty ? "Нет заездов" : "План рассчитан";
-    elements.status.className = `rounded-full px-3 py-1.5 text-[11px] font-bold ${empty ? "bg-[#f0f2ed] text-[#778176]" : "bg-[#e8f3e5] text-[#4c7b51]"}`;
+    elements.status.className = `pill status ${empty ? "empty-status" : "ready"}`;
   }
 
   function validateAndBuildPayload() {
@@ -317,7 +314,7 @@
       trucks: validated.payload.trucks.map((truck) => ({ ...truck })),
     };
     elements.calculate.disabled = true;
-    elements.calculate.querySelector("span").textContent = "Считаем план…";
+    elements.calculate.querySelector(".button-label").textContent = "Считаем план…";
     try {
       const response = await fetch(`${API_BASE}/api/plan`, {
         method: "POST",
@@ -344,12 +341,12 @@
     } catch (error) {
       if (requestNumber !== state.requestNumber) return;
       showError(error instanceof TypeError
-        ? "Не удалось подключиться к API на localhost:8000. Проверьте, запущен ли сервер; последний корректный план сохранён."
+        ? "Не удалось подключиться к API. Проверьте, запущен ли сервер; последний корректный план сохранён."
         : error.message);
     } finally {
       if (requestNumber === state.requestNumber) {
         elements.calculate.disabled = false;
-        elements.calculate.querySelector("span").textContent = "Рассчитать план";
+        elements.calculate.querySelector(".button-label").textContent = "Рассчитать план";
       }
     }
   }
@@ -385,6 +382,9 @@
       state.trucks.truck_1.completed_ids = ["A"];
       state.trucks.truck_2.max_mass_kg = 45;
       state.trucks.truck_2.max_time_min = 25;
+    } else if (preset === "overrun") {
+      state.trucks.truck_1.max_mass_kg = 25;
+      state.trucks.truck_1.completed_ids = ["A"];
     }
     renderTruckSettings();
     hideError();
